@@ -76,7 +76,7 @@ jobs:
           p.write_text(s)
           PY
 
-            - name: Build signed APK
+                - name: Build signed APK
         env:
           KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
