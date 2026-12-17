@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#080808">
+<title>Brain Blast</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="fade"></div><div id="splash"><img src="assets/logo.webp" alt="VgameMaster"></div>
+  <main id="menu" class="screen">
+    <div class="menu-art"></div>
+    <div class="game-title" data-i18n="gameTitle">BRAIN BLAST</div>
+    <div class="menu-buttons" id="mainButtons">
+      <button data-action="story" data-i18n="story">Story</button>
+      <button data-action="endless" data-i18n="endless">Endless</button>
+      <button data-action="settings" data-i18n="settings">Settings</button>
+    </div>
+    <div class="menu-buttons hidden" id="storyButtons">
+      <button data-action="continue" data-i18n="continue">Continue</button>
+      <button data-action="load" data-i18n="load">Load save</button>
+      <button data-action="new" data-i18n="newGame">New game</button>
+      <button data-action="back" data-i18n="back">Back</button>
+    </div>
+    <img class="menu-logo" src="assets/logo.webp" alt="VgameMaster">
+    <button id="language" class="language" aria-label="Change language">🇺🇸</button>
+  </main>
+
+  <section id="settings" class="screen hidden">
+    <h1 data-i18n="settings">Settings</h1>
+    <div class="settings-panel">
+      <label><span data-i18n="masterVolume">Master volume</span><input id="master" type="range" min="0" max="1" step=".01" value="1"></label>
+      <label><span data-i18n="musicVolume">Music volume</span><input id="music" type="range" min="0" max="1" step=".01" value=".7"></label>
+      <label><span data-i18n="soundVolume">Sound volume</span><input id="sound" type="range" min="0" max="1" step=".01" value="1"></label>
+    </div>
+    <button data-action="back" data-i18n="back">Back</button>
+  </section>
+
+  <section id="slots" class="screen hidden">
+    <h2 data-i18n="chooseSlot">Choose a save slot</h2>
+    <div id="slotGrid"></div>
+    <button data-action="back" data-i18n="back">Back</button>
+  </section>
+
+  <section id="story" class="screen hidden">
+    <div id="intro" class="hidden">
+      <div id="introText" class="dialogue"><div class="dialogue-text"></div></div>
+    </div>
+    <div id="scene" class="hidden">
+      <div id="world">
+        <img class="scene-bg" src="assets/room.webp" alt="">
+        <button class="hotspot bell-hotspot" id="bellHotspot" aria-label="Bell">
+          <img src="assets/bell.webp" alt="">
+          <span class="hint" data-i18n="callPatient">Call the patient</span>
+        </button>
+        <button class="hotspot paper-hotspot" id="paperHotspot" aria-label="Paper tray">
+          <img src="assets/papers.webp" alt="">
+        </button>
+        <div id="thoughts"></div>
+      </div>
+      <div id="paperOverlay" class="hidden"><div class="paper-sheet"></div></div>
+      <div id="sceneDialogue" class="dialogue hidden"><div class="dialogue-text"></div></div>
+    </div>
+  </section>
+
+  <div id="confirm" class="modal hidden">
+    <div class="modal-box"><p data-i18n="eraseQuestion">Start a new game and erase this save?</p>
+      <div><button id="cancelErase" data-i18n="cancel">Cancel</button><button id="eraseSave" data-i18n="erase">Erase</button></div>
+    </div>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>

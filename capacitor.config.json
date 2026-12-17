@@ -1,0 +1,6 @@
+{
+  "appId": "com.vgamemaster.brainblast",
+  "appName": "Brain Blast",
+  "webDir": "game",
+  "bundledWebRuntime": false
+}

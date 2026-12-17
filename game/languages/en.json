@@ -1,0 +1,34 @@
+{
+  "gameTitle": "BRAIN BLAST",
+  "story": "Story",
+  "endless": "Endless",
+  "settings": "Settings",
+  "back": "Back",
+  "continue": "Continue",
+  "load": "Load save",
+  "newGame": "New game",
+  "chooseSlot": "Choose a save slot",
+  "empty": "Empty slot",
+  "occupied": "Saved game",
+  "cancel": "Cancel",
+  "erase": "Erase",
+  "eraseQuestion": "Start a new game and erase this save?",
+  "masterVolume": "Master volume",
+  "musicVolume": "Music volume",
+  "soundVolume": "Sound volume",
+  "thoughts": [
+    "First day...",
+    "A very important day...",
+    "Is it all really real?"
+  ],
+  "callPatient": "Call the patient",
+  "emptyPaper": "Empty...",
+  "intro": [
+    "The world... Society...",
+    "It all began to fall apart after the emergence of a disease that caused horrifying symptoms and ruined people's lives.",
+    "But only one person understood how to save them.",
+    "After countless sleepless nights studying brain scans of people suffering from the disease, he found a pattern and developed a new way to fight the infection."
+  ],
+  "endlessSoon": "Endless mode will be expanded in a future update.",
+  "patientCalled": "The bell rings. Someone will come soon..."
+}
